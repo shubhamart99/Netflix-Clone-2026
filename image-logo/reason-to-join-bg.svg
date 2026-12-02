@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="base" x1="143" y1="66" x2="1472" y2="894" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25104B"/>
+      <stop offset=".48" stop-color="#17133F"/>
+      <stop offset="1" stop-color="#090D25"/>
+    </linearGradient>
+    <radialGradient id="pink" cx="0" cy="0" r="1" gradientTransform="matrix(462 242 -224 428 1290 168)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C42D9B" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#C42D9B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue" cx="0" cy="0" r="1" gradientTransform="matrix(539 278 -251 487 377 732)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#345CE7" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#345CE7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="matrix(365 209 -194 340 810 380)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#713ACB" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#713ACB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="swoosh" x1="159" y1="699" x2="1439" y2="241" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7351FF" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#B844D0" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#FF4D9D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-100" y="-100" width="1800" height="1100" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="65"/>
+    </filter>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1600v900H0z"/>
+  <g filter="url(#soft)">
+    <ellipse cx="1290" cy="168" fill="url(#pink)" rx="462" ry="242"/>
+    <ellipse cx="377" cy="732" fill="url(#blue)" rx="539" ry="278"/>
+    <ellipse cx="810" cy="380" fill="url(#violet)" rx="365" ry="209"/>
+  </g>
+  <path d="M-70 707c321-250 545-233 812-78 269 156 513 168 938-152" stroke="url(#swoosh)" stroke-width="150"/>
+  <path d="M-80 755c321-250 545-233 812-78 269 156 513 168 938-152" stroke="url(#swoosh)" stroke-width="2" opacity=".8"/>
+  <g fill="#fff">
+    <circle cx="224" cy="184" r="2" opacity=".48"/>
+    <circle cx="533" cy="126" r="1.5" opacity=".35"/>
+    <circle cx="1029" cy="164" r="2" opacity=".38"/>
+    <circle cx="1458" cy="360" r="1.5" opacity=".42"/>
+    <circle cx="1321" cy="660" r="2" opacity=".32"/>
+    <circle cx="759" cy="783" r="1.5" opacity=".38"/>
+    <circle cx="347" cy="520" r="2" opacity=".3"/>
+    <circle cx="912" cy="572" r="1.5" opacity=".35"/>
+  </g>
+</svg>

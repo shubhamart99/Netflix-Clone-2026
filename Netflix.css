@@ -1,0 +1,728 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+.movies-box{
+    cursor: pointer;
+}
+.herosec{
+    background-image: url(Images/Herosection\(background.image\).jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+}
+.herobox{
+     inset: 0;
+     width: 100%;
+     max-width: 120rem;
+     background-color: black;
+     opacity: 0.7;
+     position: absolute;
+     top: 0;
+     z-index: -1;
+}
+.navbar{
+        height: 120px;
+        flex: 0 0 120px;
+        width: 80vw;
+        margin: auto;
+   
+       display: flex;
+      
+       
+      
+}
+.nav-main-box{
+   
+    height: 80%;
+    width: 100%;
+    display: flex;
+    padding: 1rem;
+    box-sizing: border-box;
+    justify-content: space-between;
+    
+}
+.navpart-1{
+  
+    height: 50%;
+    flex: 1;
+    
+}
+.navpart-1 .netflixlogo
+{
+    height: 136%;
+    max-width:160px;
+    background-image: url(image-logo/Netflix.logo.svg);
+    background-size: cover;
+    
+}
+.navpart-2{
+   
+    height:50%;
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+    
+}
+.navpart-2 button:hover{
+    background-color: rgb(153, 22, 29);
+    cursor: pointer;
+    
+}
+.navbar select{
+    height:37px;
+    width:96px;
+    font-weight: 650;
+    color: white;
+    background-color: black;
+   padding: 9px;
+    border-radius:4px;
+
+}
+.navpart-2 select img{
+    color: white;
+}
+.navbar button{
+    height:37px;
+    width:80px;
+    font-weight: 650;
+    color: white;
+    background-color: rgb(229,9,20);
+    border: none;
+    border-radius:4px;
+}
+
+
+.sign-in-box{
+        flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sign-in-content{
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+    color: white;
+    padding: 48px 24px;
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.offer-sec{
+    max-width: 559px;
+}
+.sign-in-content h1{
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    text-align: center;
+    font-weight: 750;
+}
+.sign-in-content p{
+    font-size: 1.3rem;
+    text-align: center;
+}
+.sign-in-content h3{
+    padding: 16px;
+    font-size: 1.3rem;
+    font-weight: 300;
+    text-align: center;
+    max-width: 520px;
+}
+.email-form{
+    display: flex;
+    gap: 10px;
+    flex-flow: wrap;
+    width: 100%;
+    max-width: 487px;
+
+}
+.email-form input{
+    color:white;
+      height: 56px;
+    width: 100%;
+    max-width: 296px;
+    min-width: 0;
+    flex: 1 1 220px;
+    padding: 13px;
+    box-sizing: border-box;
+    background-color: rgba(23, 23, 23, 0.8);
+    opacity: 0.9;
+  
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+.email-form button{
+    height: 56px;
+    background-color: rgb(229, 9, 20);
+    width: 180px;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+}
+.email-form button:hover{
+    background-color: rgb(153, 22, 29);
+    cursor: pointer;
+}
+.trending-sec{
+   display: flex;
+    align-items: flex-end;
+    box-sizing: border-box;
+    max-width: 1588px;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: white;
+    width: 100%;
+    min-height: 78px;
+   padding: 0px 0px 0px 45px;
+    margin: auto;
+   
+}
+
+@media screen and (max-width: 768px){
+    .navbar{
+        width: 90vw;
+    }
+
+    .sign-in-content h1{
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+    }
+}
+
+@media screen and (max-width: 480px){
+    .navbar{
+        height: 96px;
+        flex-basis: 96px;
+    }
+
+    .nav-main-box{
+        padding: 12px 0;
+    }
+
+    .navpart-1 .netflixlogo{
+        max-width: 120px;
+        height: 30px;
+    }
+
+    .navbar select{
+        width: 82px;
+        padding: 6px;
+    }
+
+    .sign-in-content{
+        padding: 32px 20px;
+    }
+
+    .sign-in-content h3{
+        padding: 16px 0;
+        font-size: 1rem;
+    }
+
+    .email-form{
+        flex-direction: column;
+    }
+
+    .email-form input,
+    .email-form button{
+        width: 100%;
+        max-width: none;
+        flex-basis: auto;
+    }
+}
+@media screen and (max-width: 300px){
+    .nav-main-box{
+        padding: 12px 0;
+    }
+    .navpart-1{
+        min-width: 100px;
+    }
+}
+
+
+.movies-contents {
+    height: auto;
+    width: 85%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px;
+    padding: 24px;
+    margin: auto;
+    align-content: start;
+}
+@media screen and (max-width: 1190px){
+    .movies-contents{
+        grid-template-columns: 1fr 1fr 1fr 1fr ;
+       z-index: 0;
+       padding: 13px 15px;
+    }
+}
+@media screen and (max-width: 950px){
+    .movies-contents{
+        grid-template-columns: 1fr 1fr 1fr ;
+        z-index: 0;
+        justify-content: center;
+                padding: 20px 15px;
+       
+    }
+}
+@media screen and (max-width: 300px){
+    .movies-contents{
+        grid-template-columns: 1fr;
+        z-index: 0;
+        justify-content: center;
+                padding: 20px 15px;
+       
+    }
+}
+
+
+.movies-box {
+        width: 100%;
+    min-width: 211px;
+    max-height: 311px;
+    aspect-ratio: 3 / 4;
+    box-sizing: border-box;
+  
+    display: flex;
+    z-index: -1;
+    position: relative;
+    padding: 5px 20px;
+    border-radius:1rem;
+    z-index: 2;
+    transition-property: all;
+}
+.movies-box:hover{
+    transform: scale(1.03);
+    transition: all 0.3s ease-in-out;
+}
+@media screen and (max-width: 950px){
+    .movies-box{
+        min-width: 104px;
+        width: 100%;
+        margin: auto;
+      padding: 3% 8%;
+
+    }
+}
+
+
+/* box-images */
+
+.img1{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+    transition-property: all;
+
+}
+.img2{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img3{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img4{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img5{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img6{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img7{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img8{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img9{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.img10{
+    width: 100%;
+    height: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+
+}
+.movies-box span{
+
+    z-index: 2;
+    font-size: 6rem;
+    line-height: 1;
+    display: inline-block;
+    height: 1em;
+    position: relative;
+    font-weight: 700;
+    color: rgb(0,0,0);
+    -webkit-text-stroke: 0.10rem rgb(255, 255, 255);
+    text-shadow: 0 0 rem rgba(0, 0, 0, 0.5);
+    position: absolute;
+    bottom: 23px;
+    left:-1px;
+}
+
+@media screen and (max-width: 768px){
+    .movies-box span{
+        font-size: 4rem;
+        -webkit-text-stroke: 0.2rem rgb(255, 255, 255);
+        bottom: 18px;
+    }
+}
+
+@media screen and (max-width: 480px){
+    .movies-box span{
+        font-size: 3rem;
+        -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+        bottom: 12px;
+    }
+}
+
+
+/* 2nd sec  */
+
+.reasons {
+    
+    display: flex;
+    align-items: flex-end;
+    box-sizing: border-box;
+    max-width: 1588px;
+   font-weight: 500;
+    font-size: 1.2rem;
+    color: white;
+    width: 100%;
+    min-height: 78px;
+   padding: 0px 0px 20px 45px;
+    margin: auto;
+   
+
+}
+.reasons-to-join{
+   min-height: 320px;
+   height: 300px;
+   max-width: 80%;
+   margin: auto;
+   width: 100%;
+   display: flex;
+   justify-content:space-between;
+}
+.reas-box{
+    position: relative;
+    box-sizing: border-box;
+    height: 100%;
+    max-width: 23.85%;
+    width: 100%;
+   color: white;
+   background-image:url(image-logo/reason-to-join-bg.svg);
+   background-size: cover;
+   background-position: center;
+    border-radius: 1rem ;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+@media screen and (max-width: 1250px) {
+    .reasons-to-join{
+       display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        min-height: 400px;
+        max-width: 80%;
+        margin: auto;
+    }
+}
+@media screen and (max-width: 1250px) {
+    .reas-box{
+       max-width: 583px;
+    }
+}
+@media screen and (max-width: 950px) {
+    .reasons-to-join{
+              display: flex;
+        flex-direction: column;
+        min-height: 800px;
+        max-width: 80%;
+    }
+}
+@media screen and (max-width: 950px) {
+    .reas-box{
+       max-width: 100%;
+    }
+}
+.reas-box h2{
+    margin: 4% 5% 0px 5%}
+.reas-box p{
+    margin: 0% 5%;}
+
+
+    /* 3rd sec */
+
+.Question{
+     display: flex;
+    align-items: flex-end;
+    box-sizing: border-box;
+    max-width: 1588px;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: white;
+    width: 100%;
+    min-height: 78px;
+    padding: 0px 0px 0px 45px;
+    margin: auto;
+
+}
+.big-box{
+    height: auto;
+    max-width: 80%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction:column;
+    gap: 20px;
+}
+.small-boxes{
+    box-sizing: border-box;
+    min-height: 84px;
+    color: white;
+    font-size: 1.5rem;
+    padding: 26px;
+    font-weight:600;
+    background-color: rgb(45 , 45 ,45);
+    display: flex;
+    position: relative;
+    transition-property: all;
+    transition:all 0.3s ease-in-out;
+}
+.small-boxes span img:active{
+    transform: rotate(45deg);
+}
+.small-boxes:hover{
+    background-color: rgb(70, 70, 70);
+    cursor: pointer;
+}
+.small-boxes span img{
+    font-size:20px;
+    position: absolute;
+    right:30px;
+    filter: invert(1);
+    transition-property: all;
+}
+.small-boxes div{
+    position: relative;
+    max-width: calc(100% - 60px);
+}
+@media screen and (max-width: 480px){
+    .small-boxes{
+        padding: 20px;
+        font-size: 1rem;
+    }
+
+    .small-boxes span img{
+        right: 16px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .small-boxes div{
+        max-width: calc(100% - 40px);
+    }
+}
+ /* 2nd-login-sec */
+ 
+ 
+.second-login-sec{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    align-items: center;
+}
+.second-login-sec p{
+    color: white;
+    text-align: center;
+    width: 50%;
+}
+.email-form2{
+    display: flex;
+    gap: 10px;
+    flex-flow: wrap;
+    width: 100%;
+    max-width: 800px;
+}
+.email-form2 input{
+      height: 56px;
+    width: 100%;
+    max-width: 550px;
+   color: white;
+    flex: 1 1 220px;
+    padding: 13px;
+    box-sizing: border-box;
+    background-color: rgba(23, 23, 23, 0.8);
+    opacity: 0.9;
+  
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+.email-form2 button{
+       height: 56px;
+    background-color: rgb(229, 9, 20);
+    width: 100%;
+    max-width: 220px;
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 4px;
+}
+.email-form2 button:hover{
+    background-color: rgb(153, 22, 29);
+    cursor: pointer;
+}
+@media screen and (max-width:950px) {
+    .second-login-sec{
+        height:auto ;
+        max-width: 90%;
+        margin: auto;
+    }
+}
+@media screen and (max-width:950px) {
+    .email-form2{
+        height:auto ;
+        max-width: 100%;
+    }
+}
+footer{
+    height: auto;
+   
+    width: 100%;
+    max-width: 80%;
+    margin: 100px auto;
+    color: rgba(255,255,255,0.7);
+    display: flex;
+    gap: 26px;
+    flex-direction: column;
+}
+.footer p{
+    font-size: 1.5rem;
+}
+.all-lists{
+    
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+   grid-template-rows:auto;
+   margin: 35px 0px;
+}
+footer p a{
+    color: rgba(255,255,255,0.7);
+    
+}
+.all-lists a{
+    color: rgba(255,255,255,0.7);
+    font-size: 0.8rem;
+}
+.list{
+       height: auto;
+ 
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 14px;
+}
+.language2{
+    height: 36px;
+    width: 100px;
+    font-weight: 650;
+    background-color: black;
+    padding: 3px;
+    border-radius: 4px;
+    color: white;
+}
+
+@media screen and (max-width: 1200px) {
+    .all-lists{
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+        
+    }
+}@media screen and (max-width: 950px) {
+    .all-lists{
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        
+    }
+}
+@media screen and (max-width: 480px) {
+    .all-lists{
+        grid-template-columns: 1fr;
+        gap: 10px;
+        
+    }
+}
